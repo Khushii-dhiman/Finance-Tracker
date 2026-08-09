@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-28*_9_juj2=ngri2%0p&(h&mg(@7*4t+%-&n33)n_a3#wzp3g_
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'finance-tracker-0d0h.onrender.com']
 
 
 # Application definition
